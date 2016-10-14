@@ -5,6 +5,7 @@
 ## Download
 Coming soon
 
+## Overview
 ### Features
 1. **Collects data while playing**
     * List of characters on the account (names, classes, laurels, last online, last location, guild name/logo)
@@ -25,7 +26,7 @@ Coming soon
     * Crystalbind off/expiring notification - only for SSN, SSH, MM, DFN, DFH for now, it will be customizable later
     * More notifications coming in the future 
 
-## Overview
+### Screenshots
 Main window:
 ![Main window](http://imgur.com/JU9CRJz.png)
 
