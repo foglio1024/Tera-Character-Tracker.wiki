@@ -23,6 +23,7 @@ Coming soon
     * Number of characters found
     * Character logged in
     * Dungeon engaged 
+    * Vanguard quest completed
     * Crystalbind off/expiring notification - only for SSN, SSH, MM, DFN, DFH for now, it will be customizable later
     * More notifications coming in the future 
 
