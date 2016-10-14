@@ -5,6 +5,11 @@
 ## Download
 https://drive.google.com/open?id=0B_Cqa6A1OUxdMXJ1elNSdTM3VTg
 
+## Basic usage
+Just open the application before starting tera (just like DPS meter).
+It requires admin privileges (I may find a way to remove this requirement).
+**Note:** Notifications will not be showed if Tera is in Fullscreen mode, so run Tera in Windowed or Windowed Fullscreen modes to see notifications.
+
 ## Overview
 ### Features
 1. **Collects data while playing**
