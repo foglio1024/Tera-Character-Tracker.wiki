@@ -41,6 +41,7 @@ Tera world is divided into "sections" (for example Highwatch is divided into mor
 
 ### Teleporting
 Crystalbind update is also performed upon teleporting, since buffs/debuffs are refreshed during teleport. If the player just teleported to one of the "risky" dungeons, a crystalbind check will be performed and a notification will be showed if needed.
+Inventory and vanguard data are also received during teleport, so tokens and vanguard data will be updated too.
 
 ### Abnormality begin/end
 Abnormality_begin and abnormality_end are messages sent from the server when a new buff/debuff affects a player. Abnormality_begin contains info about a new started buff/debuff, like id and duration; abnormality_end is used to communicate that a certain buff/debuff had ended.
