@@ -16,7 +16,7 @@ Data that can be collected for each character at this point:
 (*) guild logo image file will not be downloaded automatically. It will be received when the user clicks on one character. This will happen only the first time you use the app, since the image will be saved and displayed correctly from that moment on.
 
 ### Character logged in
-TCT will parse the data received during loading screen. This includes inventory and vanguard window data. A notification showing "[character_name] logged in." will be displayed.
+TCT will parse the data received during loading screen. This includes inventory and vanguard window data. A notification showing "[character_name] logged in." will be displayed. Also the chosen character will become the "selected" character and its info will be displayed in the right-hand section of the main window.
 Data collected at this point:
 * Goldfinger Tokens amount
 * Elleon's Marks of valor amount
@@ -24,6 +24,8 @@ Data collected at this point:
 * Vanguard dailies
 * Vanguard weeklies
 * Crystalbind time left
+
+**Note:** any other character can be selected by clicking on the list on the left-hand side of the main window. This will not interfere with the data collected, which will be used to update only the currently logged in character's info.
 
 ### UI Windows
 Much of the data used in TCT is sent from the server when opening related UI windows:
@@ -41,5 +43,5 @@ Tera world is divided into "sections" (for example Highwatch is divided into mor
 Crystalbind update is also performed upon teleporting, since buffs/debuffs are refreshed during teleport. If the player just teleported to one of the "risky" dungeons, a crystalbind check will be performed and a notification will be showed if needed.
 
 ### Abnormality begin/end
-Abnormality_begin and abnormality_end are messages sent from the server when a new buff/debuff affects a player. Abnormality_begin contains info about a new started buff/debuff like id and duration; abnormality_end is used to communicate that a certain buff/debuff had ended.
+Abnormality_begin and abnormality_end are messages sent from the server when a new buff/debuff affects a player. Abnormality_begin contains info about a new started buff/debuff, like id and duration; abnormality_end is used to communicate that a certain buff/debuff had ended.
 When one of these two messages are received, TCT parses them to update crystalbind status accordingly.
