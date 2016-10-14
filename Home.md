@@ -14,7 +14,7 @@ Coming soon
     * Crystalbind status
     * Character location
     * Vanguard credits
-    * Vanguard dailies and weeklies (dailies reset automatically when opening app after 5am; weeklies reset automatically at the same time on Wednesday)
+    * Vanguard dailies and weeklies
     * Log at the bottom of the window displays last received data
     * Saves data to file upon closing the app (auto-save to be added later)
 
@@ -25,6 +25,10 @@ Coming soon
     * Dungeon engaged 
     * Crystalbind off/expiring notification - only for SSN, SSH, MM, DFN, DFH for now, it will be customizable later
     * More notifications coming in the future 
+
+3. **Misc**
+    * Application theme color changes automatically based on Windows theme color (Windows 8 and above only)
+    * Vanguard dailies and dungeon runs reset automatically when opening the app after 5am; weeklies reset automatically at the same time on Wednesday
 
 ### Screenshots
 Main window:
