@@ -5,5 +5,38 @@
 ## Download
 Coming soon
 
-## Basic guide
-Coming soon
+### Features
+1. **Collects data while playing**
+    * List of characters on the account (names, classes, laurels, last online, last location, guild name/logo)
+    * Goldfinger tokens
+    * Marks of valor
+    * Crystalbind status
+    * Character location
+    * Vanguard credits
+    * Vanguard dailies and weeklies (dailies reset automatically when opening app after 5am; weeklies reset automatically at the same time on Wednesday)
+    * Log at the bottom of the window displays last received data
+    * Saves data to file upon closing the app (auto-save to be added later)
+
+2. **Notification system** 
+    * Connection to server
+    * Number of characters found
+    * Character logged in
+    * Dungeon engaged 
+    * Crystalbind off/expiring notification - only for SSN, SSH, MM, DFN, DFH for now, it will be customizable later
+    * More notifications coming in the future 
+
+## Overview
+Main window:
+![Main window](http://imgur.com/JU9CRJz.png)
+
+Character logged in notification example:
+![Login example](http://imgur.com/fEPLDt9.png)
+
+Crystalbind notification example:
+![Crystalbind example](http://imgur.com/jxN7s8B.png)
+
+Expandable log of received data:
+![Log](http://imgur.com/Oljc2E8.png)
+
+Dungeons overview popup:
+![Dungeons](http://imgur.com/THO80r6.png)
