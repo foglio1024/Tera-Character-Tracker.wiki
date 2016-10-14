@@ -46,3 +46,6 @@ Inventory and vanguard data are also received during teleport, so tokens and van
 ### Abnormality begin/end
 Abnormality_begin and abnormality_end are messages sent from the server when a new buff/debuff affects a player. Abnormality_begin contains info about a new started buff/debuff, like id and duration; abnormality_end is used to communicate that a certain buff/debuff had ended.
 When one of these two messages are received, TCT parses them to update crystalbind status accordingly.
+
+### Vanguard comlpeted
+Upon clicking the "Completed" button for a finished quest in Vanguard window, a notification will be showed, displaying earned credits for that particular quest. Also that credit amount will be added to current character's vanguard credits.
