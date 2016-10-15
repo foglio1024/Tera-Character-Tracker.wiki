@@ -5,6 +5,11 @@
 ## Download
 https://drive.google.com/open?id=0B_Cqa6A1OUxdMXJ1elNSdTM3VTg
 
+## Changelog
+
+v1.00
+- Initial release
+
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 It requires admin privileges (I may find a way to remove this requirement).
