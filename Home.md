@@ -3,12 +3,17 @@
 * Winpcap -> https://www.winpcap.org/
 
 ## Download
-https://drive.google.com/open?id=0B_Cqa6A1OUxdMXJ1elNSdTM3VTg
+https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
 
-v1.00
+v1.0
 - Initial release
+
+v1.1
+- Added Crystalbind indicator
+- Refactoring and cleaning
+- Added account type detection
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
