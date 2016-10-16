@@ -15,6 +15,10 @@ v1.1
 - Refactoring and cleaning
 - Added account type detection
 
+v1.1.1
+- Removed some "debug" features
+- Fixed memory error on character selection
+
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 It requires admin privileges (I may find a way to remove this requirement).
