@@ -7,17 +7,24 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
 
-v1.0
-- Initial release
+v1.1.2
+- Crystalbind detection fixes
+- Added crystalbind notification setting
+- Other fixes
+
+v1.1.1
+- Removed some "debug" features
+- Fixed memory error on character selection
 
 v1.1
 - Added Crystalbind indicator
 - Refactoring and cleaning
 - Added account type detection
 
-v1.1.1
-- Removed some "debug" features
-- Fixed memory error on character selection
+v1.0
+- Initial release
+
+
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
