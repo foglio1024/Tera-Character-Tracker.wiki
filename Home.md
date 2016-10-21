@@ -6,6 +6,10 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.2
+- Updated for EU patch
+- Small changes to dungeon UI
+- Removed some useless notifications (verbose info will still be displayed in log)
 
 v1.1.2
 - Crystalbind detection fixes
