@@ -6,26 +6,32 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
-v1.2
+v1.3 - 26/10/16
+- Fixed crash when engaging dungeons not included in runs section
+- Added basic error logger (when errors occur, a message will be displayed and a file error.txt will be created in the application folder, then TCT will close)
+- Added notification for amount of Marks of Valor close to cap (triggers above 82 marks)
+- Added notification for Goldfinger Tokens (triggers above 80 tokens)
+
+v1.2 - 22/10/16
 - Updated for EU patch
 - Small changes to dungeon UI
 - Removed some useless notifications (verbose info will still be displayed in log)
 
-v1.1.2
+v1.1.2 - 17/10/16
 - Crystalbind detection fixes
 - Added crystalbind notification setting
 - Other fixes
 
-v1.1.1
+v1.1.1 - 16/10/16
 - Removed some "debug" features
 - Fixed memory error on character selection
 
-v1.1
+v1.1 - 16/10/16
 - Added Crystalbind indicator
 - Refactoring and cleaning
 - Added account type detection
 
-v1.0
+v1.0 - 16/10/16
 - Initial release
 
 
