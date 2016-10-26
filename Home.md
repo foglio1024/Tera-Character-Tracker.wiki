@@ -8,6 +8,7 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 ## Changelog
 v1.4 - 26/10/16
 - Updated risky dungeons list for ccb notification
+
 v1.3 - 26/10/16
 - Fixed crash when engaging dungeons not included in runs section
 - Added basic error logger (when errors occur, a message will be displayed and a file error.txt will be created in the application folder, then TCT will close)
