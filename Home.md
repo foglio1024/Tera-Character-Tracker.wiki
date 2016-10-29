@@ -6,6 +6,9 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.6 - 29/10/16
+- Fixed crash upon guild quest completion
+
 v1.5 - 29/10/16
 - Added guild quest notification (not fully tested, may be buggy or lead to app crash)
 - Base color changed to fixed
