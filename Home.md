@@ -71,15 +71,12 @@ It requires admin privileges (I may find a way to remove this requirement).
 
 2. **Notification system** 
     * Connection to server
-    * Number of characters found
-    * Character logged in
     * Dungeon engaged 
     * Vanguard quest completed
-    * Crystalbind off/expiring notification - only for SSN, SSH, MM, DFN, DFH for now, it will be customizable later
+    * Crystalbind off/expiring notification - for 3+ stars dungeons, it will be customizable later
     * More notifications coming in the future 
 
 3. **Misc**
-    * Application theme color changes automatically based on Windows theme color (Windows 8 and above only)
     * Vanguard dailies and dungeon runs reset automatically when opening the app after 5am; weeklies reset automatically at the same time on Wednesday
 
 
