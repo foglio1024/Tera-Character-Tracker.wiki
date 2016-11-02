@@ -6,6 +6,10 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.7 - 02/11/16
+- Changed base color
+- Extended notifications duration
+
 v1.6 - 29/10/16
 - Fixed crash upon guild quest completion
 
