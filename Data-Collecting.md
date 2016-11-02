@@ -37,7 +37,7 @@ Much of the data used in TCT is sent from the server when opening related UI win
 When a dungeon is engaged (first hit dealt/received after entering a dungeon) a notification will be displayed and available daily runs for that dungeon will be updated accordingly.
 
 ### Visiting new sections
-Tera world is divided into "sections" (for example Highwatch is divided into more section like Bazaar, Hall of Arms, Court of Enlightenment, etc.). Every time a character moves to a new section, character location is updated and log message is displayed (if the section is not part of the same area). When this happens, a crystalbind check is also performed, but no notifications are showed unless the player is in one of the "risky" dungeons (SSH, SSN, MM, DFN, DFH - customizable in the future).
+Tera world is divided into "sections" (for example Highwatch is divided into more section like Bazaar, Hall of Arms, Court of Enlightenment, etc.). Every time a character moves to a new section, character location is updated and log message is displayed (if the section is not part of the same area). When this happens, a crystalbind check is also performed, but no notifications are showed unless the player is in one of the "risky" dungeons (3-5 stars dungeons).
 
 ### Teleporting
 Crystalbind update is also performed upon teleporting, since buffs/debuffs are refreshed during teleport. If the player just teleported to one of the "risky" dungeons, a crystalbind check will be performed and a notification will be showed if needed.
