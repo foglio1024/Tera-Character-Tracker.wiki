@@ -6,6 +6,12 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.8 - 3/11/16
+- Added "delete character" button (deleted characters will be added again when logging to character selection screen)
+- Added "undo" button to restore deleted characters
+- Fixed bug with "notes" text box
+- Small UI changes
+
 v1.7 - 02/11/16
 - Changed base color
 - Extended notifications duration
