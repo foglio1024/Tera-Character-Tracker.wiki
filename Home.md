@@ -6,6 +6,10 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.9 - 3/11/16
+- TCT is now a single-instance app. A message will be shown when attempting to run it again
+- Changed exe name (old exe will be automatically deleted on startup if present)
+
 v1.8 - 3/11/16
 - Added "delete character" button (deleted characters will be added again when logging to character selection screen)
 - Added "undo" button to restore deleted characters
