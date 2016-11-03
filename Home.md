@@ -54,7 +54,8 @@ v1.1 - 16/10/16
 v1.0 - 16/10/16
 - Initial release
 
-
+## Known issues
+- Guild quest alert is shown even if all daily guild quests are completed
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
