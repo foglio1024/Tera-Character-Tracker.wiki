@@ -6,6 +6,12 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.10 - 28/11/16
+- Updated for EU patch
+- Fixed new bugs related to dungeon runs counters
+- Added banked gold parsing (only displayed in log for now, it will be used for future features)
+- Slightly changed notification design
+
 v1.9 - 3/11/16
 - TCT is now a single-instance app. A message will be shown when attempting to run it again
 - Changed exe name (old exe will be automatically deleted on startup if present)
