@@ -6,6 +6,10 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.11 - 1/12/16
+- Reworked UI
+- Added ilvl to character info
+
 v1.10 - 28/11/16
 - Updated for EU patch
 - Fixed new bugs related to dungeon runs counters
