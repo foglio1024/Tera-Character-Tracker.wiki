@@ -6,6 +6,11 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.12 - 2/12/16
+- More UI changes
+- Added Dragonwing Scale counter
+- Fixed zone detection
+
 v1.11 - 1/12/16
 - Reworked UI
 - Added ilvl to character info
