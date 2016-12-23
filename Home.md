@@ -6,6 +6,12 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.13 - 23/12/16
+- Changed notifications looks
+- Added sound for some notifications
+- Modified inventory parser. Now it will be disabled when in combat, since it demands more CPU usage, but will avoid incorrect parsing of inventory items
+- Various fixes
+
 v1.12 - 2/12/16
 - More UI changes
 - Added Dragonwing Scale counter
