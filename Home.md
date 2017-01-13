@@ -8,7 +8,7 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 ## Changelog
 v1.14 - 14/01/17
 - Various fixes
-- Added auto-updater: user will be prompted to download new version (if available) when application starts; if use agrees, new version will be downloaded and executed (still buggy, it may delete existing TCT data)
+- Added auto-updater: user will be prompted to download new version (if available) when application starts; if use agrees, new version will be downloaded and executed (still buggy, it may delete existing TCT data; it may have been just a testing related problem anyway)
 
 v1.13 - 23/12/16
 - Changed notifications looks
