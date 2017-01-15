@@ -6,6 +6,12 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.16 - 15/01/17
+- Changed the way updater works (now it will be downloaded from server only when needed and won't delete existing data)
+
+v1.15 - 15/01/17
+- Fixed inventory bugs
+
 v1.14 - 14/01/17
 - Added new type on notifications which displays acquired/spent tokens (goldfinger, marks of valor, dragon scales); it appears on the right
 - Inventory parser is now disabled only if player enters combat while noctenium infusion is activated
