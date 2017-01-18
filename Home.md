@@ -6,6 +6,13 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
+v1.17 - upcoming 19/01/17
+- Added indicators for guild quests (small dot on each dungeon run counter). Blue indicates available guild quest for that dungeon, orange indicates quest in progress, green indicates quest done (but not yet "completed")
+- Added dungeon clears counters
+- Various UI and parsers fixes and changes
+- New application icon
+- EU patch 
+
 v1.16 - 15/01/17
 - Changed the way updater works (now it will be downloaded from server only when needed and won't delete existing data)
 
