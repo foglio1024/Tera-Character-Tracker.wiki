@@ -6,7 +6,14 @@
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
 ## Changelog
-v1.17 - upcoming 19/01/17
+v2.0 - upcoming
+- Reworked sniffer. Now it should work with all Tera versions (can't test this though)
+- Changed minimize behaviour to "minimize to system tray" (double click the tray icon to restore the window)
+- The application will not crash if update server or data are not available
+- Main window doesen't lose focus anymore when a notification is showed
+- Various fixes
+
+v1.17 - 19/01/17
 - Added indicators for guild quests (small dot on each dungeon run counter). Blue indicates available guild quest for that dungeon, orange indicates quest in progress, green indicates quest done (but not yet "completed")
 - Added dungeon clears counters
 - Various UI and parsers fixes and changes
