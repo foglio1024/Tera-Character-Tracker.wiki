@@ -8,12 +8,15 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 **NOTE: Since I changed web host, all versions older than 2.0 will not be able to autoupdate, so they will require manual update (download TCT-[2.x].zip and copy its contents into your current TCT folder, overwriting any existing file)**
 
 ## Changelog
+v2.1 - 9/02/17
+- Fixed account type parsing
+
 v2.0 - 9/02/17
 - Reworked sniffer. Now it should work with all Tera versions (can't test this though)
 - Changed minimize behaviour to "minimize to system tray" (double click the tray icon to restore the window)
 - The application will not crash if update server or data are not available
 - Main window doesen't lose focus anymore when a notification is showed
-- Fixed crash upon accepting new rally quest
+- Fixed crash upon accepting new rally quest (needs more testing)
 - Changed "dungeon engaged" notification to display remaining dungeon entries
 - EU Patch 52
 - Account type is now updated (displays dungeon runs indicators correctly; it doesen't update maximum runs until daily reset though)
