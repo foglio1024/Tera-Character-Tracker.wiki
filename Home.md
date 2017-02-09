@@ -5,6 +5,8 @@
 ## Download
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 
+**NOTE: Since I changed web host, all versions older than 2.0 will not be able to autoupdate, so they will require manual update (download TCT-[2.x].zip and copy its contents into your current TCT folder, overwriting any existing file)**
+
 ## Changelog
 v2.0 - upcoming
 - Reworked sniffer. Now it should work with all Tera versions (can't test this though)
