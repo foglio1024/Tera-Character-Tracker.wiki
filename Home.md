@@ -11,7 +11,12 @@ v2.0 - upcoming
 - Changed minimize behaviour to "minimize to system tray" (double click the tray icon to restore the window)
 - The application will not crash if update server or data are not available
 - Main window doesen't lose focus anymore when a notification is showed
-- Various fixes
+- Fixed crash upon accepting new rally quest
+- Changed "dungeon engaged" notification to display remaining dungeon entries
+- EU Patch 52
+- Account type is now updated (displays dungeon runs indicators correctly; it doesen't update maximum runs until daily reset though)
+- Reworked UI; bottom bar color changes depending on connection status
+- Various other fixes
 
 v1.17 - 19/01/17
 - Added indicators for guild quests (small dot on each dungeon run counter). Blue indicates available guild quest for that dungeon, orange indicates quest in progress, green indicates quest done (but not yet "completed")
