@@ -1,6 +1,6 @@
 ## Requirements
 * .NET Framework -> https://www.microsoft.com/net/download
-* Winpcap -> https://www.winpcap.org/
+* Winpcap -> https://www.winpcap.org/ (check ShinraMeter prerequisites if not using Winpcap [here](https://github.com/neowutran/ShinraMeter/wiki#prerequisite))
 
 ## Download
 https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
