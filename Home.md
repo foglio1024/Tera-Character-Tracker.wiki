@@ -117,11 +117,14 @@ v1.0 - 16/10/16
 - Initial release
 
 ## Known issues
-- Guild quest alert is shown even if all daily guild quests are completed
+- Dungeon clears counter may display incorrect values
+- Inventory items data may be parsed incorrectly 
+- Dungeon clears are not updated after clearing a dungeon, but only when opening Character info window (P)
+
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
-It requires admin privileges (I may find a way to remove this requirement).
+It requires admin privileges.
 
 **Note:** Notifications will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see notifications. (TCT will keep collecting data even if you play in Fullscreen mode anyway)
 
@@ -131,18 +134,21 @@ It requires admin privileges (I may find a way to remove this requirement).
     * List of characters on the account (names, classes, laurels, last online, last location, guild name/logo)
     * Goldfinger tokens
     * Marks of valor
+    * Dragonwing Scales
     * Crystalbind status
     * Character location
     * Vanguard credits
     * Vanguard dailies and weeklies
     * Log at the bottom of the window displays last received data
-    * Saves data to file upon closing the app (auto-save to be added later)
+    * Saves data to file upon closing the app or when switching character
 
 2. **Notification system** 
-    * Connection to server
+    * Connection/disconnection
     * Dungeon engaged 
-    * Vanguard quest completed
+    * Vanguard credits earned/spent
     * Crystalbind off/expiring notification - for 3+ stars dungeons, it will be customizable later
+    * Guild quest available when entering dungeon
+    * Goldfinger tokens, Marks of valor, Dragonwing scales, Vanguard credits close to cap
     * More notifications coming in the future 
 
 3. **Misc**
