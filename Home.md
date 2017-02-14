@@ -8,6 +8,10 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 **NOTE: Since I changed web host, all versions older than 2.0 will not be able to autoupdate, so they will require manual update (download TCT-[2.x].zip and copy its contents into your current TCT folder, overwriting any existing file)**
 
 ## Changelog
+v.2.03
+- Fixed guild quests always showing as completed
+- Fixed crystalbind notifications showing even when crystalbind was on
+
 v2.02 - 10/02/17
 - Fixed dungeon clears parsing
 
@@ -120,7 +124,6 @@ v1.0 - 16/10/16
 - Initial release
 
 ## Known issues
-- Dungeon clears counter may display incorrect values
 - Inventory items data may be parsed incorrectly 
 - Dungeon clears are not updated after clearing a dungeon, but only when opening Character info window (P)
 
