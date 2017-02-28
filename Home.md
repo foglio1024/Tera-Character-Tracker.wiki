@@ -8,7 +8,7 @@ https://drive.google.com/drive/folders/0B_Cqa6A1OUxdeDFvTEpZYmtzT2M
 **NOTE: Since I changed web host, all versions older than 2.0 will not be able to autoupdate, so they will require manual update (download TCT-[2.x].zip and copy its contents into your current TCT folder, overwriting any existing file)**
 
 ## Changelog
-v2.06 - coming probably on 28/02/17
+v2.06 - 28/02/17
 - Added dark theme
 - Added "compact view" button
 - Removed notes textbox
